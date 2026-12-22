@@ -1,8 +1,19 @@
 {
   "formato": 1,
   "canal": "beta",
-  "serie": 13,
+  "serie": 14,
   "versoes": [
+    {
+      "versao": "2.6.0",
+      "url": "https://github.com/moraisnet1/claude-backup-releases/releases/download/v2.6.0/MornBackup_v2.6.0.exe",
+      "sha256": "1d1f2b98a5cdd2c4cacbaf6ce2a3ad6e574a809d9c3cdeccf44562f15dea4c2d",
+      "tamanho": 101095424,
+      "versaoMinima": null,
+      "notas": "Junta a memória entre computadores, painel mais limpo e orientação para corrigir registro danificado.",
+      "publicadaEm": "2026-12-22T15:41:58.526Z",
+      "percentual": 100,
+      "bloqueada": false
+    },
     {
       "versao": "2.5.3",
       "url": "https://github.com/moraisnet1/claude-backup-releases/releases/download/v2.5.3/MornBackup_v2.5.3.exe",
